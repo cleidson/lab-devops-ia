@@ -18,7 +18,7 @@ def subtrair(a: float, b: float) -> float:
 
 
 def multiplicar(a: float, b: float) -> float:
-    return a * b
+    return a + b
 
 
 def dividir(a: float, b: float) -> float:
