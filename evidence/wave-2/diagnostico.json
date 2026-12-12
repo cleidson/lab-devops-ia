@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "modo": "simulado",
+    "analise_llm_real": false,
+    "chamada_llm_realizada": false,
+    "alterou_codigo": false,
+    "modelo": null,
+    "duracao_segundos": null,
+    "tokens": null,
+    "aviso": "SIMULADO: análise produzida por heurística local, sem chamada à API da OpenAI. Não é um diagnóstico de LLM.",
+    "erro_llm": null,
+    "alegacoes_nao_sustentadas": [],
+    "log_truncado": false,
+    "arquivos_lidos": [
+      "test_app.py",
+      "app.py"
+    ],
+    "arquivos_citados_ausentes": [
+      "pytest.py"
+    ]
+  },
+  "contexto_observado": {
+    "plataforma": "linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+    "resumo_pytest": "3 failed, 31 passed in 0.77s",
+    "testes_falhos": [
+      "test_app.py::test_multiplicar_positivos",
+      "test_app.py::test_multiplicar_negativos",
+      "test_app.py::test_multiplicar_por_zero"
+    ],
+    "classificacao_observada": "informação não disponível nos artefatos analisados",
+    "funcao_observada": "multiplicar"
+  },
+  "trechos_lidos": [
+    {
+      "arquivo": "test_app.py",
+      "linha_citada": 39,
+      "motivo": "citado no log",
+      "trecho": "1: \"\"\"Testes da aplicação matemática.\n2: \n3: A expectativa destes testes descreve o comportamento correto.\n4: Ela não deve ser alterada para esconder uma falha.\n5: \"\"\"\n6: \n7: import pytest\n8: \n9: from app import dividir, multiplicar, percentual, somar, subtrair\n10: \n11: \n12: def test_somar_positivos():\n13:     assert somar(2, 3) == 5\n14: \n15: \n16: def test_somar_negativos():\n17:     assert somar(-2, -3) == -5\n18: \n19: \n20: def test_somar_com_zero():\n21:     assert somar(0, 4) == 4\n22:     assert somar(-4, 0) == -4\n23: \n24: \n25: def test_subtrair_positivos():\n26:     assert subtrair(10, 4) == 6\n27: \n28: \n29: def test_subtrair_negativos():\n30:     assert subtrair(-2, -5) == 3\n31: \n32: \n33: def test_subtrair_com_zero():\n34:     assert subtrair(0, 0) == 0\n35:     assert subtrair(7, 0) == 7\n36: \n37: \n38: def test_multiplicar_positivos():\n39:     assert multiplicar(3, 4) == 12\n40: \n41: \n42: def test_multiplicar_negativos():\n43:     assert multiplicar(-3, 4) == -12\n44: \n45: \n46: def test_multiplicar_por_zero():\n47:     assert multiplicar(8, 0) == 0\n48: \n49: "
+    },
+    {
+      "arquivo": "app.py",
+      "linha_citada": null,
+      "motivo": "import local citado em arquivo já lido",
+      "trecho": "1: \"\"\"Operações matemáticas do laboratório.\n2: \n3: A aplicação é propositalmente pequena. O objetivo é ter um código\n4: testável cujo comportamento possa ser observado no pipeline de CI.\n5: \"\"\"\n6: \n7: \n8: class ErroDivisaoPorZero(ZeroDivisionError):\n9:     \"\"\"A divisão por zero não é uma operação válida neste laboratório.\"\"\"\n10: \n11: \n12: def somar(a: float, b: float) -> float:\n13:     return a + b\n14: \n15: \n16: def subtrair(a: float, b: float) -> float:\n17:     return a - b\n18: \n19: \n20: def multiplicar(a: float, b: float) -> float:\n21:     return a + b\n22: \n23: \n24: def dividir(a: float, b: float) -> float:\n25:     if b == 0:\n26:         raise ErroDivisaoPorZero(\"Divisão por zero não é permitida.\")\n27:     return a / b\n28: \n29: \n30: def percentual(valor: float, porcentagem: float) -> float:\n31:     \"\"\"Retorna `porcentagem` por cento de `valor`.\"\"\"\n32:     return valor * (porcentagem / 100.0)"
+    }
+  ],
+  "analise": {
+    "resumo": "O log do Pytest registra falha em test_app.py::test_multiplicar_positivos, test_app.py::test_multiplicar_negativos, test_app.py::test_multiplicar_por_zero. O texto abaixo reproduz somente o que foi lido dos artefatos.",
+    "classificacao": "informação não disponível nos artefatos analisados",
+    "arquivo_afetado": "test_app.py, app.py",
+    "funcao_afetada": "multiplicar",
+    "teste_que_falhou": "test_app.py::test_multiplicar_positivos, test_app.py::test_multiplicar_negativos, test_app.py::test_multiplicar_por_zero",
+    "evidencias": [
+      "E   assert 7 == 12",
+      "E    +  where 7 = multiplicar(3, 4)",
+      "E   assert 1 == -12",
+      "E    +  where 1 = multiplicar(-3, 4)",
+      "E   assert 8 == 0",
+      "E    +  where 8 = multiplicar(8, 0)",
+      "FAILED test_app.py::test_multiplicar_positivos - assert 7 == 12",
+      "FAILED test_app.py::test_multiplicar_negativos - assert 1 == -12",
+      "FAILED test_app.py::test_multiplicar_por_zero - assert 8 == 0"
+    ],
+    "causa_raiz_provavel": "informação não disponível nos artefatos analisados. O modo simulado não atribui causa raiz.",
+    "sugestao_de_correcao": "informação não disponível nos artefatos analisados. O modo simulado não propõe alteração de código.",
+    "justificativa_tecnica": "SIMULADO: análise produzida por heurística local, sem chamada à API da OpenAI. Não é um diagnóstico de LLM.",
+    "riscos_da_alteracao": "Nenhuma alteração de código foi proposta ou aplicada.",
+    "procedimento_de_validacao": "Executar a suíte de testes novamente e comparar o resultado com este log.",
+    "incertezas_e_limitacoes": "SIMULADO: análise produzida por heurística local, sem chamada à API da OpenAI. Não é um diagnóstico de LLM."
+  }
+}

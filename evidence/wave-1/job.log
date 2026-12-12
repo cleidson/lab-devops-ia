@@ -1,0 +1,385 @@
+Testes e diagnóstico	Set up job	﻿2026-12-12T23:43:11.7280936Z Current runner version: '2.338.2'
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7312197Z ##[group]Runner Image Provisioner
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7313363Z Hosted Compute Agent
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7314131Z Version: 20261111.635
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7314974Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7316246Z Build Date: 2026-11-11T01:49:01Z
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7317111Z Worker ID: {cfb2b404-c603-4d5d-80f3-00b4277a4b5f}
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7318113Z Region: westus2
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7318804Z Cloud: Azure
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7319490Z ##[endgroup]
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7321909Z ##[group]Operating System
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7322697Z Ubuntu
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7323325Z 26.04.1
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7324071Z LTS
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7324728Z ##[endgroup]
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7325631Z ##[group]Runner Image
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7326432Z Image: ubuntu-26.04
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7327102Z Version: 20261129.15.1
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7328560Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7330773Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7332082Z ##[endgroup]
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7333471Z ##[group]GITHUB_TOKEN Permissions
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7336157Z Contents: read
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7336856Z Metadata: read
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7337662Z ##[endgroup]
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7340080Z Secret source: Actions
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7341370Z Cache mode: write
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7342229Z Prepare workflow directory
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7885184Z Prepare all required actions
+Testes e diagnóstico	Set up job	2026-12-12T23:43:11.7966452Z Getting action download info
+Testes e diagnóstico	Set up job	2026-12-12T23:43:12.2698755Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Testes e diagnóstico	Set up job	2026-12-12T23:43:12.3697752Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+Testes e diagnóstico	Set up job	2026-12-12T23:43:12.4948483Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+Testes e diagnóstico	Set up job	2026-12-12T23:43:12.7904972Z Complete job name: Testes e diagnóstico
+Testes e diagnóstico	Checkout do código	﻿2026-12-12T23:43:12.8612490Z ##[group]Run actions/checkout@v4
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8613485Z with:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8613880Z   repository: cleidson/lab-devops-ia
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8617360Z   token: ***
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8617724Z   ssh-strict: true
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8618086Z   ssh-user: git
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8618855Z   persist-credentials: true
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8619281Z   clean: true
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8619658Z   sparse-checkout-cone-mode: true
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8620100Z   fetch-depth: 1
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8620455Z   fetch-tags: false
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8620813Z   show-progress: true
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8621170Z   lfs: false
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8621504Z   submodules: false
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8621900Z   set-safe-directory: true
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8622312Z   allow-unsafe-pr-checkout: false
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:12.8622967Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1270138Z Syncing repository: cleidson/lab-devops-ia
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1273982Z ##[group]Getting Git version info
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1275549Z Working directory is '/home/runner/work/lab-devops-ia/lab-devops-ia'
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1277355Z [command]/usr/bin/git version
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1289410Z git version 2.56.1
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1306045Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1318424Z Temporarily overriding HOME='/home/runner/work/_temp/972e1750-f33c-4c8d-ad62-58f6f6a39e49' before making global git config changes
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1321989Z Adding repository directory to the temporary git global config as a safe directory
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1323971Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lab-devops-ia/lab-devops-ia
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1382055Z Deleting the contents of '/home/runner/work/lab-devops-ia/lab-devops-ia'
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1385759Z ##[group]Initializing the repository
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1390453Z [command]/usr/bin/git init /home/runner/work/lab-devops-ia/lab-devops-ia
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1489504Z hint: Using 'master' as the name for the initial branch. This default branch name
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1491684Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1492589Z hint: to use in all of your new repositories, which will suppress this warning,
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1493365Z hint: call:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1493910Z hint:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1494420Z hint: 	git config --global init.defaultBranch <name>
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1495011Z hint:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1496014Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1496797Z hint: 'development'. The just-created branch can be renamed via this command:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1497390Z hint:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1497735Z hint: 	git branch -m <name>
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1498277Z hint:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1499054Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1504323Z Initialized empty Git repository in /home/runner/work/lab-devops-ia/lab-devops-ia/.git/
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1518101Z [command]/usr/bin/git remote add origin https://github.com/cleidson/lab-devops-ia
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1558050Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1559187Z ##[group]Disabling automatic garbage collection
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1560929Z [command]/usr/bin/git config --local gc.auto 0
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1591123Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1592329Z ##[group]Setting up auth
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1597196Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.1625474Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2002925Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2031602Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2270144Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2302354Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2544399Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2581939Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2583477Z ##[group]Fetching the repository
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.2592434Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +dc1a3552873ca751b54f0fa14420dee1497cdc1d:refs/remotes/origin/main
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5467326Z From https://github.com/cleidson/lab-devops-ia
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5468888Z  * [new ref]         dc1a3552873ca751b54f0fa14420dee1497cdc1d -> origin/main
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5472088Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5473415Z ##[group]Determining the checkout info
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5474750Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5476187Z [command]/usr/bin/git sparse-checkout disable
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5493855Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5521980Z ##[group]Checking out the ref
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5525664Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5589933Z Switched to a new branch 'main'
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5598310Z branch 'main' set up to track 'origin/main'.
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5601546Z ##[endgroup]
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5644512Z [command]/usr/bin/git log -1 --format=%H
+Testes e diagnóstico	Checkout do código	2026-12-12T23:43:13.5664066Z dc1a3552873ca751b54f0fa14420dee1497cdc1d
+Testes e diagnóstico	Configurar Python	﻿2026-12-12T23:43:13.6081883Z ##[group]Run actions/setup-python@v5
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6082893Z with:
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6083636Z   python-version: 3.12
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6084454Z   cache: pip
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6085327Z   check-latest: false
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6093954Z   token: ***
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6094744Z   update-environment: true
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6095729Z   allow-prereleases: false
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6096758Z   freethreaded: false
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.6097575Z ##[endgroup]
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.7307828Z ##[group]Installed versions
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.7472706Z (node:2078) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.7476765Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.7478970Z Successfully set up CPython (3.12.16)
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.7481704Z ##[endgroup]
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:13.8297668Z [command]/opt/hostedtoolcache/Python/3.12.16/x64/bin/pip cache dir
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:14.2053249Z /home/runner/.cache/pip
+Testes e diagnóstico	Configurar Python	2026-12-12T23:43:14.4860837Z pip cache is not found
+Testes e diagnóstico	Instalar dependências	﻿2026-12-12T23:43:14.5034655Z ##[group]Run python -m pip install --upgrade pip
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5036222Z ^[[36;1mpython -m pip install --upgrade pip^[[0m
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5037416Z ^[[36;1mpython -m pip install -r requirements.txt^[[0m
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5072803Z shell: /usr/bin/bash -e {0}
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5073658Z env:
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5074533Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5076194Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5077657Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5078974Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5080271Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5081583Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:14.5082708Z ##[endgroup]
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.1309492Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (26.3)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.2446404Z Collecting pip
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.2763699Z   Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.2872251Z Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.3397886Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 56.4 MB/s  0:00:00
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.4538781Z Installing collected packages: pip
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.4539846Z   Attempting uninstall: pip
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.4540872Z     Found existing installation: pip 26.3
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.5036638Z     Uninstalling pip-26.3:
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:15.5084879Z       Successfully uninstalled pip-26.3
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.4337327Z Successfully installed pip-26.3.1
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.7906086Z Collecting pytest==8.4.2 (from -r requirements.txt (line 1))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.8216724Z   Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.8695619Z Collecting openai==1.109.1 (from -r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.8749219Z   Downloading openai-1.109.1-py3-none-any.whl.metadata (29 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.8925767Z Collecting iniconfig>=1 (from pytest==8.4.2->-r requirements.txt (line 1))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.8995953Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.9156344Z Collecting packaging>=20 (from pytest==8.4.2->-r requirements.txt (line 1))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.9220327Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.9351687Z Collecting pluggy<2,>=1.5 (from pytest==8.4.2->-r requirements.txt (line 1))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.9433540Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.9742754Z Collecting pygments>=2.7.2 (from pytest==8.4.2->-r requirements.txt (line 1))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:16.9928803Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.0106595Z Collecting anyio<5,>=3.5.0 (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.0178456Z   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.0318720Z Collecting distro<2,>=1.7.0 (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.0387141Z   Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.0554475Z Collecting httpx<1,>=0.23.0 (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.0624752Z   Downloading httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.1707858Z Collecting jiter<1,>=0.4.0 (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.1771255Z   Downloading jiter-0.19.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.2626050Z Collecting pydantic<3,>=1.9.0 (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.2696126Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.2940459Z Collecting sniffio (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.3174994Z   Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.3610360Z Collecting tqdm>4 (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.3687276Z   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.3877288Z Collecting typing-extensions<5,>=4.11 (from openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.3945748Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.4291065Z Collecting idna>=2.8 (from anyio<5,>=3.5.0->openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.4364658Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.4565133Z Collecting certifi (from httpx<1,>=0.23.0->openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.4630989Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.4820625Z Collecting httpcore==1.* (from httpx<1,>=0.23.0->openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.4892800Z   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.5162950Z Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.5234741Z   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.5381803Z Collecting annotated-types>=0.6.0 (from pydantic<3,>=1.9.0->openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:17.5454306Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.0531402Z Collecting pydantic-core==2.50.5 (from pydantic<3,>=1.9.0->openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.0598614Z   Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.0729846Z Collecting typing-inspection>=0.4.4 (from pydantic<3,>=1.9.0->openai==1.109.1->-r requirements.txt (line 2))
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.0800992Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.0929235Z Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1146123Z Downloading openai-1.109.1-py3-none-any.whl (948 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1319745Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 948.6/948.6 kB 52.3 MB/s  0:00:00
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1392122Z Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1486046Z Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1572672Z Downloading httpx-0.29.0-py3-none-any.whl (73 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1667039Z Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1755479Z Downloading jiter-0.19.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (338 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1848526Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.1936630Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2030842Z Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2318775Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 75.1 MB/s  0:00:00
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2389076Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2471931Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2564409Z Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2654564Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2756065Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.2837362Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.3135019Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.3310950Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 67.6 MB/s  0:00:00
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.3386152Z Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.3471881Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.3557174Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.3662328Z Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:18.4592338Z Installing collected packages: typing-extensions, tqdm, sniffio, pygments, pluggy, packaging, jiter, iniconfig, idna, h11, distro, certifi, annotated-types, typing-inspection, pytest, pydantic-core, httpcore, anyio, pydantic, httpx, openai
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:20.5315714Z 
+Testes e diagnóstico	Instalar dependências	2026-12-12T23:43:20.5337519Z Successfully installed annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 distro-1.9.0 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 idna-3.22 iniconfig-2.3.1 jiter-0.19.0 openai-1.109.1 packaging-26.4 pluggy-1.7.0 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pytest-8.4.2 sniffio-1.3.1 tqdm-4.70.1 typing-extensions-4.16.0 typing-inspection-0.4.5
+Testes e diagnóstico	Executar testes	﻿2026-12-12T23:43:20.6159786Z ##[group]Run set -o pipefail
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6160082Z ^[[36;1mset -o pipefail^[[0m
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6160299Z ^[[36;1mmkdir -p evidence^[[0m
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6160693Z ^[[36;1mpython -m pytest -vv --tb=short --junitxml=evidence/pytest-junit.xml 2>&1 | tee evidence/pytest.log^[[0m
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6190059Z shell: /usr/bin/bash -e {0}
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6190284Z env:
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6190507Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6190872Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6191215Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6191515Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6191815Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6192115Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:20.6192374Z ##[endgroup]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6336272Z ============================= test session starts ==============================
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6356365Z platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6357240Z cachedir: .pytest_cache
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6357850Z rootdir: /home/runner/work/lab-devops-ia/lab-devops-ia
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6358623Z plugins: anyio-4.16.0
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6771618Z collecting ... collected 34 items
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6772361Z 
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6828821Z test_app.py::test_somar_positivos PASSED                                 [  2%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6836361Z test_app.py::test_somar_negativos PASSED                                 [  5%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6842176Z test_app.py::test_somar_com_zero PASSED                                  [  8%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6848024Z test_app.py::test_subtrair_positivos PASSED                              [ 11%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6853533Z test_app.py::test_subtrair_negativos PASSED                              [ 14%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6859191Z test_app.py::test_subtrair_com_zero PASSED                               [ 17%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6864586Z test_app.py::test_multiplicar_positivos PASSED                           [ 20%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6870143Z test_app.py::test_multiplicar_negativos PASSED                           [ 23%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6875791Z test_app.py::test_multiplicar_por_zero PASSED                            [ 26%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6881493Z test_app.py::test_multiplicar_zero_por_zero PASSED                       [ 29%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6887139Z test_app.py::test_dividir_positivos PASSED                               [ 32%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6892632Z test_app.py::test_dividir_negativos PASSED                               [ 35%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6898347Z test_app.py::test_dividir_numerador_zero PASSED                          [ 38%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6904826Z test_app.py::test_dividir_por_zero PASSED                                [ 41%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6910504Z test_app.py::test_percentual_positivo PASSED                             [ 44%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6916010Z test_app.py::test_percentual_zero PASSED                                 [ 47%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6922462Z test_app.py::test_percentual_negativo PASSED                             [ 50%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6929096Z test_genai_analyst.py::test_sanitizar_remove_segredos PASSED             [ 52%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6935807Z test_genai_analyst.py::test_analisar_log_extrai_falha_literal PASSED     [ 55%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6941612Z test_genai_analyst.py::test_analisar_log_sem_falha_nao_inventa PASSED    [ 58%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6968870Z test_genai_analyst.py::test_coletar_fontes_ignora_traversal_e_segue_import_local PASSED [ 61%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6981938Z test_genai_analyst.py::test_coletar_fontes_registra_arquivo_citado_inexistente PASSED [ 64%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.6998072Z test_genai_analyst.py::test_modo_simulado_nao_chama_api_mesmo_com_chave PASSED [ 67%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7010352Z test_genai_analyst.py::test_custo_bloqueia_chamada_real PASSED           [ 70%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7024041Z test_genai_analyst.py::test_modo_real_fundamenta_e_descarta_invencao PASSED [ 73%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7030960Z test_genai_analyst.py::test_prompt_isola_instrucao_maliciosa PASSED      [ 76%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7043912Z test_genai_analyst.py::test_falha_da_api_preserva_evidencia_e_redige_segredo PASSED [ 79%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7056013Z test_genai_analyst.py::test_sem_chave_informa_procedimento PASSED        [ 82%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7071947Z test_genai_analyst.py::test_truncamento_preserva_o_final_do_log PASSED   [ 85%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7073050Z test_genai_analyst.py::test_fundamentar_rejeita_teste_inexistente PASSED [ 88%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7169794Z test_genai_analyst.py::test_cli_grava_relatorio_simulado PASSED          [ 91%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:21.7181297Z test_genai_analyst.py::test_cli_log_ausente PASSED                       [ 94%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:22.2442727Z test_genai_analyst.py::test_sdk_oficial_expoe_cliente_local PASSED       [ 97%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:22.3240662Z test_genai_analyst.py::test_workflow_preserva_falha_e_nao_expõe_segredo_de_fork PASSED [100%]
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:22.3241979Z 
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:22.3242992Z - generated xml file: /home/runner/work/lab-devops-ia/lab-devops-ia/evidence/pytest-junit.xml -
+Testes e diagnóstico	Executar testes	2026-12-12T23:43:22.3244120Z ============================== 34 passed in 0.62s ==============================
+Testes e diagnóstico	Publicar logs de teste	﻿2026-12-12T23:43:22.4990826Z ##[group]Run actions/upload-artifact@v4
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4991082Z with:
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4991245Z   name: pytest-logs
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4991470Z   path: evidence/pytest.log
+Testes e diagnóstico	Publicar logs de teste	evidence/pytest-junit.xml
+Testes e diagnóstico	Publicar logs de teste	
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4991737Z   if-no-files-found: warn
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4991934Z   retention-days: 15
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4992122Z   compression-level: 6
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4992297Z   overwrite: false
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4992475Z   include-hidden-files: false
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4992665Z env:
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4992874Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4993223Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4993561Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4993865Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4994159Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4994668Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.4994963Z ##[endgroup]
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.6621960Z (node:2163) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.6667914Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.6710400Z Multiple search paths detected. Calculating the least common ancestor of all paths
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.6719021Z The least common ancestor is /home/runner/work/lab-devops-ia/lab-devops-ia/evidence. This will be the root directory of the artifact
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.6721051Z With the provided path, there will be 2 files uploaded
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.6723138Z Artifact name is valid!
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:22.6723685Z Root directory input is valid!
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.0647934Z Beginning upload of artifact content to blob storage
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.0813148Z (node:2163) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.3743542Z Uploaded bytes 1811
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.4466103Z Finished uploading artifact content to blob storage!
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.4466930Z SHA256 digest of uploaded artifact zip is 92bcb3e73dd899fde766783a96f97901727eaadc7b62a615f80ca805c5d98309
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.4467546Z Finalizing artifact upload
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.7983814Z Artifact pytest-logs.zip successfully finalized. Artifact ID 16645252172
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.7984597Z Artifact pytest-logs has been successfully uploaded! Final size is 1811 bytes. Artifact ID is 16645252172
+Testes e diagnóstico	Publicar logs de teste	2026-12-12T23:43:23.7985690Z Artifact download URL: https://github.com/cleidson/lab-devops-ia/actions/runs/49041681089/artifacts/16645252172
+Testes e diagnóstico	Publicar diagnóstico	﻿2026-12-12T23:43:23.8162118Z ##[group]Run actions/upload-artifact@v4
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8162365Z with:
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8162544Z   name: genai-diagnosis
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8162794Z   path: evidence/diagnostico.md
+Testes e diagnóstico	Publicar diagnóstico	evidence/diagnostico.json
+Testes e diagnóstico	Publicar diagnóstico	
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8163080Z   if-no-files-found: ignore
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8163281Z   retention-days: 15
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8163467Z   compression-level: 6
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8163662Z   overwrite: false
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8163850Z   include-hidden-files: false
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8164047Z env:
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8164262Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8164609Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8164944Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8165528Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8165873Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8166184Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.8166485Z ##[endgroup]
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.9566595Z (node:2175) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.9567932Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.9612298Z Multiple search paths detected. Calculating the least common ancestor of all paths
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.9619864Z The least common ancestor is /home/runner/work/lab-devops-ia/lab-devops-ia/evidence. This will be the root directory of the artifact
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.9621274Z No files were found with the provided path: evidence/diagnostico.md
+Testes e diagnóstico	Publicar diagnóstico	2026-12-12T23:43:23.9622082Z evidence/diagnostico.json. No artifacts will be uploaded.
+Testes e diagnóstico	Publicar resumo	﻿2026-12-12T23:43:23.9742265Z ##[group]Run {
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9742498Z ^[[36;1m{^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9742711Z ^[[36;1m  echo "## Resumo do laboratório"^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9742954Z ^[[36;1m  echo ""^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9743186Z ^[[36;1m  echo "- Resultado da etapa de testes: success"^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9743444Z ^[[36;1m  echo ""^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9743820Z ^[[36;1m  if [ -f evidence/pytest.log ]; then^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9744077Z ^[[36;1m    echo "### Final do log do Pytest"^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9744299Z ^[[36;1m    echo '```'^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9744504Z ^[[36;1m    tail -n 30 evidence/pytest.log^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9744729Z ^[[36;1m    echo '```'^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9744900Z ^[[36;1m  fi^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9745096Z ^[[36;1m  if [ -f evidence/diagnostico.md ]; then^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9746161Z ^[[36;1m    echo "### Diagnóstico"^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9746411Z ^[[36;1m    cat evidence/diagnostico.md^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9746627Z ^[[36;1m  else^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9746860Z ^[[36;1m    echo "Agente GenAI não foi acionado nesta execução."^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9747181Z ^[[36;1m  fi^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9747358Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9776969Z shell: /usr/bin/bash -e {0}
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9777183Z env:
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9777410Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9777786Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9778128Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9778439Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9778756Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9779065Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Testes e diagnóstico	Publicar resumo	2026-12-12T23:43:23.9779333Z ##[endgroup]
+Testes e diagnóstico	Post Configurar Python	﻿2026-12-12T23:43:23.9932467Z Post job cleanup.
+Testes e diagnóstico	Post Configurar Python	2026-12-12T23:43:24.0968604Z (node:2189) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Testes e diagnóstico	Post Configurar Python	2026-12-12T23:43:24.0969747Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Testes e diagnóstico	Post Configurar Python	2026-12-12T23:43:24.1215099Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/lab-devops-ia/lab-devops-ia --files-from manifest.txt --use-compress-program zstdmt
+Testes e diagnóstico	Post Configurar Python	2026-12-12T23:43:24.4351484Z (node:2189) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Testes e diagnóstico	Post Configurar Python	2026-12-12T23:43:25.3668593Z Sent 10792952 of 10792952 (100.0%), 10.9 MBs/sec
+Testes e diagnóstico	Post Configurar Python	2026-12-12T23:43:25.6591050Z Cache saved with the key: setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-23c53fd69590f4ac455f0ebfad7a3def7d0b8423edaba7e618a3cc0192e7fd5f
+Testes e diagnóstico	Post Checkout do código	﻿2026-12-12T23:43:25.6744677Z Post job cleanup.
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7514684Z [command]/usr/bin/git version
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7552545Z git version 2.56.1
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7592676Z Temporarily overriding HOME='/home/runner/work/_temp/29d36a27-9cf7-4ded-83be-265fcd4e3e7c' before making global git config changes
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7594027Z Adding repository directory to the temporary git global config as a safe directory
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7596152Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lab-devops-ia/lab-devops-ia
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7632062Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7665120Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7919983Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7941897Z http.https://github.com/.extraheader
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7951785Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.7984149Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.8223395Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Testes e diagnóstico	Post Checkout do código	2026-12-12T23:43:25.8252933Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Testes e diagnóstico	Complete job	﻿2026-12-12T23:43:25.8637099Z Cleaning up orphan processes
+Testes e diagnóstico	Complete job	2026-12-12T23:43:25.8942978Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

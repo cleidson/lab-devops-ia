@@ -1,0 +1,67 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/lab-devops-ia/lab-devops-ia
+plugins: anyio-4.16.0
+collecting ... collected 34 items
+
+test_app.py::test_somar_positivos PASSED                                 [  2%]
+test_app.py::test_somar_negativos PASSED                                 [  5%]
+test_app.py::test_somar_com_zero PASSED                                  [  8%]
+test_app.py::test_subtrair_positivos PASSED                              [ 11%]
+test_app.py::test_subtrair_negativos PASSED                              [ 14%]
+test_app.py::test_subtrair_com_zero PASSED                               [ 17%]
+test_app.py::test_multiplicar_positivos FAILED                           [ 20%]
+test_app.py::test_multiplicar_negativos FAILED                           [ 23%]
+test_app.py::test_multiplicar_por_zero FAILED                            [ 26%]
+test_app.py::test_multiplicar_zero_por_zero PASSED                       [ 29%]
+test_app.py::test_dividir_positivos PASSED                               [ 32%]
+test_app.py::test_dividir_negativos PASSED                               [ 35%]
+test_app.py::test_dividir_numerador_zero PASSED                          [ 38%]
+test_app.py::test_dividir_por_zero PASSED                                [ 41%]
+test_app.py::test_percentual_positivo PASSED                             [ 44%]
+test_app.py::test_percentual_zero PASSED                                 [ 47%]
+test_app.py::test_percentual_negativo PASSED                             [ 50%]
+test_genai_analyst.py::test_sanitizar_remove_segredos PASSED             [ 52%]
+test_genai_analyst.py::test_analisar_log_extrai_falha_literal PASSED     [ 55%]
+test_genai_analyst.py::test_analisar_log_sem_falha_nao_inventa PASSED    [ 58%]
+test_genai_analyst.py::test_coletar_fontes_ignora_traversal_e_segue_import_local PASSED [ 61%]
+test_genai_analyst.py::test_coletar_fontes_registra_arquivo_citado_inexistente PASSED [ 64%]
+test_genai_analyst.py::test_modo_simulado_nao_chama_api_mesmo_com_chave PASSED [ 67%]
+test_genai_analyst.py::test_custo_bloqueia_chamada_real PASSED           [ 70%]
+test_genai_analyst.py::test_modo_real_fundamenta_e_descarta_invencao PASSED [ 73%]
+test_genai_analyst.py::test_prompt_isola_instrucao_maliciosa PASSED      [ 76%]
+test_genai_analyst.py::test_falha_da_api_preserva_evidencia_e_redige_segredo PASSED [ 79%]
+test_genai_analyst.py::test_sem_chave_informa_procedimento PASSED        [ 82%]
+test_genai_analyst.py::test_truncamento_preserva_o_final_do_log PASSED   [ 85%]
+test_genai_analyst.py::test_fundamentar_rejeita_teste_inexistente PASSED [ 88%]
+test_genai_analyst.py::test_cli_grava_relatorio_simulado PASSED          [ 91%]
+test_genai_analyst.py::test_cli_log_ausente PASSED                       [ 94%]
+test_genai_analyst.py::test_sdk_oficial_expoe_cliente_local PASSED       [ 97%]
+test_genai_analyst.py::test_workflow_preserva_falha_e_nao_expõe_segredo_de_fork PASSED [100%]
+
+=================================== FAILURES ===================================
+__________________________ test_multiplicar_positivos __________________________
+test_app.py:39: in test_multiplicar_positivos
+    assert multiplicar(3, 4) == 12
+E   assert 7 == 12
+E    +  where 7 = multiplicar(3, 4)
+__________________________ test_multiplicar_negativos __________________________
+test_app.py:43: in test_multiplicar_negativos
+    assert multiplicar(-3, 4) == -12
+E   assert 1 == -12
+E    +  where 1 = multiplicar(-3, 4)
+__________________________ test_multiplicar_por_zero ___________________________
+test_app.py:47: in test_multiplicar_por_zero
+    assert multiplicar(8, 0) == 0
+E   assert 8 == 0
+E    +  where 8 = multiplicar(8, 0)
+- generated xml file: /home/runner/work/lab-devops-ia/lab-devops-ia/evidence/pytest-junit.xml -
+=========================== short test summary info ============================
+FAILED test_app.py::test_multiplicar_positivos - assert 7 == 12
+ +  where 7 = multiplicar(3, 4)
+FAILED test_app.py::test_multiplicar_negativos - assert 1 == -12
+ +  where 1 = multiplicar(-3, 4)
+FAILED test_app.py::test_multiplicar_por_zero - assert 8 == 0
+ +  where 8 = multiplicar(8, 0)
+========================= 3 failed, 31 passed in 0.77s =========================
