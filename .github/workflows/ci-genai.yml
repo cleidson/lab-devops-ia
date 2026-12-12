@@ -1,0 +1,102 @@
+name: CI com diagnóstico GenAI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-genai-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  testes:
+    name: Testes e diagnóstico
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Executar testes
+        id: testes
+        run: |
+          set -o pipefail
+          mkdir -p evidence
+          python -m pytest -vv --tb=short --junitxml=evidence/pytest-junit.xml 2>&1 | tee evidence/pytest.log
+
+      - name: Publicar logs de teste
+        if: always() && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pytest-logs
+          path: |
+            evidence/pytest.log
+            evidence/pytest-junit.xml
+          if-no-files-found: warn
+          retention-days: 15
+
+      - name: Diagnosticar falha com GenAI
+        if: failure() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        env:
+          # mock é o padrão. Uma chamada real exige GENAI_MODE=real,
+          # GENAI_ALLOW_PAID=yes e o secret OPENAI_API_KEY. Isso gera custo.
+          GENAI_MODE: ${{ vars.GENAI_MODE || 'mock' }}
+          GENAI_ALLOW_PAID: ${{ vars.GENAI_ALLOW_PAID || 'no' }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6-luna' }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python genai_analyst.py --log evidence/pytest.log --source-root . --output-dir evidence
+
+      - name: Diagnosticar falha sem segredo
+        if: failure() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
+        env:
+          GENAI_MODE: mock
+          GENAI_ALLOW_PAID: "no"
+          OPENAI_API_KEY: ""
+        run: python genai_analyst.py --log evidence/pytest.log --source-root . --output-dir evidence
+
+      - name: Publicar diagnóstico
+        if: always() && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: genai-diagnosis
+          path: |
+            evidence/diagnostico.md
+            evidence/diagnostico.json
+          if-no-files-found: ignore
+          retention-days: 15
+
+      - name: Publicar resumo
+        if: always() && !cancelled()
+        run: |
+          {
+            echo "## Resumo do laboratório"
+            echo ""
+            echo "- Resultado da etapa de testes: ${{ steps.testes.outcome }}"
+            echo ""
+            if [ -f evidence/pytest.log ]; then
+              echo "### Final do log do Pytest"
+              echo '```'
+              tail -n 30 evidence/pytest.log
+              echo '```'
+            fi
+            if [ -f evidence/diagnostico.md ]; then
+              echo "### Diagnóstico"
+              cat evidence/diagnostico.md
+            else
+              echo "Agente GenAI não foi acionado nesta execução."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

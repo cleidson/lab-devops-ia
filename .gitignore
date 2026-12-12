@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+*.log
+!evidence/**/*.log
+evidence/pytest-junit.xml
